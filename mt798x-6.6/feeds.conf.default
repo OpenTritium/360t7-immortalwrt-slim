@@ -1,2 +1,2 @@
-src-git packages https://github.com/immortalwrt/packages.git^0cb6db25afff9a17be88520bc3fdd8f4c79f80de
-src-git luci https://github.com/immortalwrt/luci.git^80ed8a44f244627c5a9f808d09f4c3d8f985b764
+src-git packages https://github.com/immortalwrt/packages.git^c9704be2555700c0a887c1be6e6af8266eb7cd26
+src-git luci https://github.com/immortalwrt/luci.git^ae91dc6da042e94d8bcb1b4196c7d07374149e53
